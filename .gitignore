@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+dataset/
+model/
+.env
+venv/
+.ipynb_checkpoints/
+*.csv
